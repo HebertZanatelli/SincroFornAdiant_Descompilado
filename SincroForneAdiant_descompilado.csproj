@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--Project was exported from assembly: C:\Users\heber\OneDrive\Área de Trabalho\Serv_Presumido\Serv_Presumido\SincroForneAdiant.exe-->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2B185D87-FBC4-4690-B43B-8413C81EA3CB}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>SincroForneAdiant</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <ApplicationVersion>1.0.0.0</ApplicationVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="RestSharp">
+      <HintPath>lib\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Text.Json">
+      <HintPath>lib\System.Text.Json.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Utilities\ComandosDDL.cs" />
+    <Compile Include="Utilities\Requester.cs" />
+    <Compile Include="Entidade\Conexao.cs" />
+    <Compile Include="Entidade\ParLogin.cs" />
+    <Compile Include="Entidade\PurchaseDownPayments.cs" />
+    <Compile Include="Entidade\ParamServico.cs" />
+    <Compile Include="Entidade\PurchaseInvoices.cs" />
+    <Compile Include="SAPbobsCOM\BoFieldTypes.cs" />
+    <Compile Include="SAPbobsCOM\BoFldSubTypes.cs" />
+    <Compile Include="SAPbobsCOM\BoObjectTypes.cs" />
+    <Compile Include="SAPbobsCOM\BoUTBTableType.cs" />
+    <Compile Include="SAPbobsCOM\Company.cs" />
+    <Compile Include="SAPbobsCOM\ICompany.cs" />
+    <Compile Include="SAPbobsCOM\IUserFieldsMD.cs" />
+    <Compile Include="SAPbobsCOM\IUserTablesMD.cs" />
+    <Compile Include="SAPbobsCOM\IValidValuesMD.cs" />
+    <Compile Include="SAPbobsCOM\UserFieldsMD.cs" />
+    <Compile Include="SAPbobsCOM\UserTablesMD.cs" />
+    <Compile Include="SAPbobsCOM\ValidValuesMD.cs" />
+    <Compile Include="SAPbobsCOM\_ICompanyEvents.cs" />
+    <Compile Include="SAPbobsCOM\_ICompanyEvents_Event.cs" />
+    <Compile Include="SAPbouiCOM\Application.cs" />
+    <Compile Include="SAPbouiCOM\Company.cs" />
+    <Compile Include="SAPbouiCOM\IApplication.cs" />
+    <Compile Include="SAPbouiCOM\ICompany.cs" />
+    <Compile Include="SAPbouiCOM\ISboGuiApi.cs" />
+    <Compile Include="SAPbouiCOM\SboGuiApi.cs" />
+    <Compile Include="SAPbouiCOM\_IApplicationEvents.cs" />
+    <Compile Include="SAPbouiCOM\_IApplicationEvents_Event.cs" />
+    <Compile Include="AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
